@@ -12,6 +12,8 @@ This repository contains the authoritative **Chronograf Specification**, includi
 
 Chronograf is part of the broader **OpenRGD** initiative.
 
+For a separate personal perspective on the research questions connecting time, memory and cognitive continuity, see [Chronograf on Pasquale Ranieri (Paky)'s research atlas](https://paky.dev/projects/chronograf/). The specification in this repository remains authoritative; the linked overview is contextual, not a normative specification or conformance claim.
+
 ---
 
 ## Vision
