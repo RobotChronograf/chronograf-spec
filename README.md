@@ -1,6 +1,8 @@
 # Chronograf Specification  
 **The Temporal Standard for Autonomous Systems**
 
+> [Candidate review for 0.3](docs/reconciliation/CHR-CONS-02B/README.md) compares both draft RFCs against the existing sources. It records an unresolved Oneiric domain, an unmatched Agent loop and incomplete manifest hashes. Qualified time and normative release remain on hold.
+
 Chronograf defines a formal, machine-readable temporal substrate designed to unify how autonomous systems, cognitive agents, and simulation engines perceive, represent, and exchange time.
 
 This repository contains the authoritative **Chronograf Specification**, including:
