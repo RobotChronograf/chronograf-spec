@@ -1,0 +1,79 @@
+{
+  "id": "CHR-CONS-02B",
+  "scope": "candidate_review_only",
+  "normative": false,
+  "accepted": false,
+  "runtime_implemented": false,
+  "qualified_time": false,
+  "actuation_authority": false,
+  "inputs": {
+    "base": {
+      "repository": "RobotChronograf/chronograf-spec",
+      "commit": "f7511c86e181de119443bc5ef15fd78a5ab284aa",
+      "blobs": {
+        "spec/chronograf/layers/time_channels.rcg": "948fb1a22bfa757e943ef53054f8660f0cc6923d",
+        "spec/chronograf/layers/time_kernel.rcg": "280d93df6d88bb195a46a8f68f0d726185dc2874",
+        "spec/chronograf/layers/time_topology.rcg": "a269ca1ea6f5f52f96b495328b184488bedebca3",
+        "spec/chronograf/manifest/chronograf_manifest.rcg": "aba680d2362872b082262de981e9c44b9a83e509"
+      }
+    },
+    "architecture": {
+      "repository": "RobotChronograf/chronograf-spec",
+      "commit": "21a262f6688f89db571fac42a1071995e57ba85f",
+      "blobs": {
+        "docs/rfc/CHR-0.3A/INTEROPERABILITY.md": "7662dc402a26f596bbc2a5c21429eff0f779b963",
+        "docs/rfc/CHR-0.3A/README.md": "e6ea3f1bf17e513cf1c8eb04ec64cae507b22402",
+        "docs/rfc/CHR-0.3A/REVIEW_GATES.md": "18f465a84f29410c78796bf662ad76a76cba13db",
+        "docs/rfc/CHR-0.3A/STATUS.json": "371b409fc8a88e31f9869501cf1ee30d485d0b90",
+        "docs/rfc/CHR-0.3A/TEMPORAL_MODEL.md": "3997e118fc36e611cd486e2f7f08df6998f1baaa"
+      }
+    },
+    "grammar": {
+      "repository": "RobotChronograf/chronograf-spec",
+      "commit": "dd9135e85729ff8aebf4288162a56df03073baf3",
+      "blobs": {
+        "docs/rfc/CHR-STD-00/COMPATIBILITY.md": "a277bae728e3f0b9acd21d7d869b9ca561020729",
+        "docs/rfc/CHR-STD-00/GRAMMAR_PROFILE.md": "2b6ff3deab1529d9a0b1952c40c2346507fcaabc",
+        "docs/rfc/CHR-STD-00/README.md": "5002540904dc4d11e5587af4374793e0eb8a5edc",
+        "docs/rfc/CHR-STD-00/RESEARCH_ENTRY.md": "69b2f322f3871c75293dcfc9f8644cf8475f811a",
+        "docs/rfc/CHR-STD-00/SPECIFICATION_POLICY.md": "a07aad90afccc4c7d06c3e5a589d3c07d16f8e71",
+        "docs/rfc/CHR-STD-00/STATUS.json": "2ee693939b719a7704acecf6282fa5fea428df2d"
+      }
+    },
+    "legacy": {
+      "repository": "RobotChronograf/chronograf",
+      "commit": "80dc9cc3dd0cf16a94a0c6b08ce4c8c5a37ae6b5",
+      "blobs": {
+        "spec/chronograf/layers/time_channels.rcg": "7849a319c7820cf70d312c09341ea2366024d05b",
+        "src/robotchronograf/sync.py": "959d2721b499e8c2a2667b10c2b39507bf96d122"
+      }
+    },
+    "core": {
+      "repository": "OpenRGD/openrgd",
+      "commit": "f658019b4c2a31b56303629ac1ae46762e68553c",
+      "blobs": {
+        "contracts/agent/v0.1.0/contracts/00_TEMPORAL_CHRONON_PROFILE.md": "867e42a8830266daa10468ea8eba19df87341688",
+        "contracts/agent/v0.1.0/schemas/cognition-proposal.schema.json": "de5984cd4ce2d86dcf481494d49e2a09a2e0e7fb",
+        "contracts/agent/v0.1.0/schemas/decision-trace.schema.json": "9c831a264408014148303e02639a1af6ac1ba749",
+        "contracts/evolution/v0.2.0/BITEMPORAL_KNOWLEDGE_QUERIES.md": "c0ba7eb7f894066db6af9168d1a45dcc515315d6",
+        "contracts/evolution/v0.2.0/EVOL_E3_OWNER_HANDOFF.md": "950e6063ef9619e90862960f6f3a6a0d2787aceb",
+        "contracts/temporal-memory/v0.1.0/COG_HISTORY_HANDOFF.md": "5c57c14924f91b764bb59eff5ea34f0a202a9218",
+        "contracts/temporal-memory/v0.1.0/COMMIT_AND_QUERY.md": "7627452fe81b9282a242b526abd9b0a7f42a1171",
+        "contracts/temporal-memory/v0.1.0/PRIVACY_AND_THREATS.md": "7bcbc20721bfb3a9d45de09eeafa26a70993b9cc",
+        "contracts/temporal-memory/v0.1.0/README.md": "9a35c76b4e2583b51034db18b2bc7dc541366bab",
+        "contracts/temporal-memory/v0.1.0/STATUS.json": "1addcda79c00767724ab42a9c4051c749a0d21c3",
+        "contracts/temporal-memory/v0.1.0/TEMPORAL_DELTA.md": "04d96cbff42c242779bc76d267b14ad620c5f2f0",
+        "contracts/temporal-memory/v0.1.0/VALIDATION.md": "15515734f8699d17ecb433196ae89de42f7262d2",
+        "contracts/temporal-memory/v0.1.0/conformance.py": "1824e5b78ef1d1aec2d88623d24954852a6d3bd3",
+        "contracts/temporal-memory/v0.1.0/fixtures/negative.json": "3be53c9c4a7e1be0e4ef8b04266e7264dda6c561",
+        "contracts/temporal-memory/v0.1.0/fixtures/positive.json": "418fb30a52ab57bf45e9acb58f888fff4d2a9ac1",
+        "contracts/temporal-memory/v0.1.0/schemas/temporal-memory.schema.json": "9ed412fb8749cd7aeb8eeb23f2305d98ecfc0de8",
+        "contracts/temporal-memory/v0.1.0/validate.py": "53bb979e3f56631faf5935a031c14bd9eedac632",
+        "docs/reconciliation/core-cons-01/README.md": "af99a8e0ee27b828cf3b31a6b0d913b23365a1e7",
+        "docs/reconciliation/core-cons-01/reality-ingress.md": "6dee6c500e58565d83f3b455a319d4221c467b37",
+        "docs/reconciliation/ri/CORE_RI_02.md": "08d8a0afb190f2093acada4dbbc9faa4dba13a2f",
+        "spec/rgd_schema.jsonc": "20b4291497bbf44f10e99b50707a4d706db7c3c0"
+      }
+    }
+  }
+}
